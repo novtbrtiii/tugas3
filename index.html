@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menghitung Nilai</title>
+</head>
+<body style="background-color: beige;">
+    <h1 align="center">Menghitung Nilai</h1>
+    <table align="center"  border="5" style="background-color: darkgray;">
+      <tr>
+        <td><label>Angka 1</label></td>
+        <td><input id="angka1" placeholder="angka1"></td>
+      </tr>
+      <tr>
+        <td><label>Angka 2</label></td>
+        <td><input id="angka2" placeholder="angka2"></td>
+      </tr>
+      <tr>
+        <td><label><b>Hasil :</b></label></td>
+        <td><span id="hasil"></span></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><button onclick="hitung('+')">+</button>
+            <button onclick="hitung('-')">-</button>
+            <button onclick="hitung('*')">*</button>
+            <button onclick="hitung('/')">/</button></td>
+      </tr>
+    </table>
+
+    <script>
+           var angka1 = document.getElementById("angka1");
+           var angka2 = document.getElementById("angka2");
+           var hasil = document.getElementById("hasil");
+          function hitung(value) {
+            var proses;
+            switch (value) {
+              case "+":
+              proses = parseInt(angka1.value) + parseInt(angka2.value)
+              hasil.innerHTML = proses;
+              break; 
+
+              case "-":
+              proses = parseInt(angka1.value) - parseInt(angka2.value)
+              hasil.innerHTML = proses;
+              break; 
+
+              case "*":
+              proses = parseInt(angka1.value) * parseInt(angka2.value)
+              hasil.innerHTML = proses;
+              break; 
+
+              case "/":
+              proses = parseInt(angka1.value) / parseInt(angka2.value)
+              hasil.innerHTML = proses;
+              break; 
+
+            }
+          }
+    </script>
+</body>
+</html>
